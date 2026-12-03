@@ -1,2 +1,1 @@
-# final-year-project
-My final year project 
+Chest X-ray disease classifier (DenseNet121, PyTorch) with Grad-CAM explanations, deployed on Streamlit
